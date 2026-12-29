@@ -16,7 +16,6 @@ import CertificationsPage from "./pages/CertificationsPage";
 import Profile from "./pages/Profile";
 import Recruiter from "./pages/Recruiter";
 import ProjectDetail from "./components/ProjectDetail";
-import ChatWidget from "./components/ChatWidget";
 import CV from "./components/CV";
 import ErrorBoundary from "./components/ErrorBoundary";
 
@@ -114,7 +113,6 @@ export default function App() {
   return (
     <ErrorBoundary>
       <Platform />
-      <ChatWidget />
     </ErrorBoundary>
   );
 }

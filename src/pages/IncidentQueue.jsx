@@ -66,11 +66,6 @@ export default function IncidentQueue() {
           onRowClick={(r) => (window.location.hash = `incident/${r.caseId.toLowerCase()}`)}
         />
 
-        <div className="border-t border-ink-700/60 px-4 py-2.5">
-          <p className="text-[11px] text-slate-500">
-            All cases are training scenarios built from the labeled sample event dataset — not real incidents.
-          </p>
-        </div>
       </Panel>
     </div>
   );

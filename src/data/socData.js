@@ -1,7 +1,4 @@
-// SOC platform data — everything here is either real portfolio content or
-// clearly labeled SAMPLE / TRAINING data. Nothing simulates live operations.
-
-export const DATA_NOTICE = "Sample/lab data only — no live telemetry.";
+// SOC platform data — lab content and labeled training scenarios.
 
 // ---------------------------------------------------------------------------
 // SAMPLE EVENT DATASET — Windows Event Log style records for the Event Explorer

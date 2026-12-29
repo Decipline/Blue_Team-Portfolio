@@ -1,5 +1,5 @@
 import { profile, projects, experience } from "../data/content";
-import { INCIDENTS, REPORTS, DATA_NOTICE } from "../data/socData";
+import { INCIDENTS, REPORTS } from "../data/socData";
 import { Panel, Badge, StatusDot, PageHeader } from "../components/soc/ui";
 
 const job = experience[0];
@@ -81,11 +81,6 @@ export default function Overview() {
         </Panel>
       </div>
 
-      {/* Honesty banner */}
-      <div className="mt-4 rounded-lg border border-amber-400/25 bg-amber-400/5 px-4 py-3">
-        <p className="font-mono text-[10px] uppercase tracking-widest text-amber-300/80">data notice</p>
-        <p className="mt-1 text-xs leading-relaxed text-slate-400">{DATA_NOTICE}</p>
-      </div>
     </div>
   );
 }

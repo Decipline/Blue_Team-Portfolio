@@ -1,4 +1,4 @@
-import { DETECTIONS, DATA_NOTICE } from "../data/socData";
+import { DETECTIONS } from "../data/socData";
 import { Panel, PageHeader, Badge, SampleTag } from "../components/soc/ui";
 
 const STATUS_TONE = {
@@ -46,9 +46,6 @@ export default function Detections() {
         ))}
       </div>
 
-      <div className="mt-4 rounded-lg border border-ink-700/70 bg-ink-900/50 px-4 py-3">
-        <p className="text-xs text-slate-500">{DATA_NOTICE} “Proposed example” items are draft logic, not validated detections.</p>
-      </div>
     </div>
   );
 }

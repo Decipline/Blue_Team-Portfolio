@@ -1,5 +1,5 @@
 import { Fragment, useMemo, useState } from "react";
-import { SAMPLE_EVENTS, EVENT_ID_REFERENCE, DATA_NOTICE } from "../data/socData";
+import { SAMPLE_EVENTS, EVENT_ID_REFERENCE } from "../data/socData";
 import { Panel, PageHeader, SampleTag, Badge } from "../components/soc/ui";
 
 const HOSTS = [...new Set(SAMPLE_EVENTS.map((e) => e.host))];
@@ -152,7 +152,6 @@ export default function EventExplorer() {
             </div>
           ))}
         </div>
-        <p className="mt-3 text-xs text-slate-500">{DATA_NOTICE}</p>
       </Panel>
     </div>
   );

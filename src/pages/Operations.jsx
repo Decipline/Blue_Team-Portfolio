@@ -1,5 +1,5 @@
 import { skillCategories } from "../data/content";
-import { DETECTIONS, DATA_NOTICE } from "../data/socData";
+import { DETECTIONS } from "../data/socData";
 import { Panel, PageHeader, Badge } from "../components/soc/ui";
 
 // Security Operations — the "what I do" landing: monitoring, triage,
@@ -88,9 +88,6 @@ export default function Operations() {
         </Panel>
       </div>
 
-      <div className="mt-4 rounded-lg border border-ink-700/70 bg-ink-900/50 px-4 py-3">
-        <p className="text-xs leading-relaxed text-slate-500">{DATA_NOTICE}</p>
-      </div>
     </div>
   );
 }

@@ -38,7 +38,6 @@ function buildCommands() {
     { type: "Link", label: "LinkedIn Profile", hint: "linkedin.com/in/hemantkhadka", action: () => window.open(profile.linkedin, "_blank") },
     { type: "Link", label: "TryHackMe Profile", hint: "tryhackme.com", action: () => window.open(profile.tryhackme, "_blank") },
     { type: "Link", label: "SOC-Blue-Team Repository", hint: "github.com/Decipline/SOC-Blue-Team", action: () => window.open(profile.repo, "_blank") },
-    { type: "Action", label: "Ask the Portfolio Assistant", hint: "opens chat", action: () => window.dispatchEvent(new CustomEvent("open-assistant")) },
   );
   return cmds;
 }

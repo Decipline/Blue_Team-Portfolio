@@ -46,11 +46,6 @@ export default function ThreatIntel() {
         ))}
       </div>
 
-      <div className="mt-4 rounded-lg border border-ink-700/70 bg-ink-900/50 px-4 py-3">
-        <p className="text-xs text-slate-500">
-          Framework-level study only — IOC feeds and threat-actor tracking are planned learning areas.
-        </p>
-      </div>
     </div>
   );
 }

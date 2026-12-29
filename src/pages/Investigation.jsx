@@ -130,11 +130,6 @@ export default function Investigation({ caseId }) {
         </div>
       </div>
 
-      <div className="mt-4 rounded-lg border border-amber-400/25 bg-amber-400/5 px-4 py-3">
-        <p className="text-xs leading-relaxed text-slate-400">
-          This is a training scenario built from labeled sample data — it demonstrates investigation methodology, not a real security incident.
-        </p>
-      </div>
     </div>
   );
 }
