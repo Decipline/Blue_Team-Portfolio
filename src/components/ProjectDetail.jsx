@@ -66,7 +66,7 @@ export default function ProjectDetail({ slug }) {
       {/* Breadcrumb + status */}
       <Reveal>
         <nav aria-label="Breadcrumb" className="font-mono text-xs text-slate-500">
-          <a href="#projects" className="transition-colors hover:text-mint-300">← All projects</a>
+          <a href="#overview" className="transition-colors hover:text-mint-300">← SOC Overview</a>
           <span className="mx-2 text-slate-700">/</span>
           <span className="text-slate-400">{project.id}</span>
         </nav>

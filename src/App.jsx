@@ -60,6 +60,9 @@ function useHashRoute() {
   return hash;
 }
 
+// Legacy/removed routes that should land on the overview instead of 404.
+const ROUTE_ALIASES = { siem: "overview", projects: "overview" };
+
 function Platform() {
   const route = useHashRoute();
 
@@ -84,7 +87,8 @@ function Platform() {
     );
   }
 
-  const Page = PAGES[route];
+  const resolved = ROUTE_ALIASES[route] || route;
+  const Page = PAGES[resolved];
   if (!Page) {
     return (
       <SocShell route={route}>
@@ -94,7 +98,7 @@ function Platform() {
   }
 
   return (
-    <SocShell route={route}>
+    <SocShell route={resolved}>
       <Page />
     </SocShell>
   );
